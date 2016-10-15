@@ -57,6 +57,7 @@ And if you think that you have a contribution to make to this wiki, share an exp
 
 
 *Well you earned it... Here's Saphira, one of the coolest dragons ever :*
+
 ![](http://s19.postimg.org/4julykhir/Saphira.jpg)
 
 ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---
@@ -69,6 +70,7 @@ This team, the GhostAssassins, has many goals read all about it get rewarded wit
 And the last part. Something added purely for amusement purposes. It's a fictive history about GhostAssassins & the tales of our legendary dragon riders.    
 
 *A legendary Italonian GhostAssassin named "Apollinare Ventresca" (read all about it in our Legends and History)*
+
 ![](https://s16.postimg.org/g3shusaad/tumblr_nor88twg_Fs1uufoudo1_1280.jpg)
 
 ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---
@@ -86,6 +88,7 @@ You may find a lot of usefull information gathered by our players on the **Drago
 - Breeding Dragons (you'll need a massive chicken)
 
 *The beautifull "Isbeil Dudina", the last known painting after her misterious dissapearance*
+
 ![](http://fantasygallery.net/dudina/baby_dragon-by_Elena_Dudina.jpg)
 
 ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---
@@ -104,6 +107,7 @@ We all know there are many many buildings. And we like to blast them to shreds e
 - Towers to kill Dragons (whooohooo our favorite)
 
 *The "Castle of Gentwerpmere", a unpenatrable fortres. Until one of the GhostAssassins (Bof Llerstenn) of old decided to make it the "Pile of rubbish of Gentwerpmere". Read all about that story in our GhostAssassin History*
+
 ![](http://pre15.deviantart.net/8193/th/pre/i/2015/027/e/f/dragon_s_castle_by_klauspillon-d8fmohg.jpg)
 
 ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---
@@ -148,6 +152,7 @@ An essential page...
 #9. Piff
 
 A lot more of Piff the Magic dragon 
+
 ![](http://piffthemagicdragon.com/wp-content/uploads/2014/08/2016PressPicture3-1200x1500.jpg)
 
 ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---
